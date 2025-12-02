@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "titulo": "Estudiar PF",
+    "descripcion": "Repasar composición",
+    "completada": false,
+    "fechaCreacion": "2025-02-15T14:23:10.123Z",
+    "prioridad": "alta"
+  },
+  {
+    "id": 2,
+    "titulo": "Comprar comida",
+    "descripcion": "Verduras y frutas",
+    "completada": false,
+    "fechaCreacion": "2025-02-15T14:23:12.981Z",
+    "prioridad": "media"
+  }
+]
